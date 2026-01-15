@@ -1,0 +1,5 @@
+{
+  "name": "Kirchhoff Solver Sinhala",
+  "description": "A high-quality multi-loop circuit simulator using Modified Nodal Analysis (MNA) with support for non-linear bulbs and transient capacitors, localized in Sinhala.",
+  "requestFramePermissions": []
+}
